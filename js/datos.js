@@ -114,7 +114,7 @@ Puedes dejar una línea en blanco para separar párrafos.`
       id: "Cross.Nathaniel_3", clave: "NOCTIS.AETERNA",
       expediente: {
         nombre: "Diego Aquino Thorne",
-        foto: "img/aquino.PNG", fotoCredito: "@elcuadernodealan_", fotoCreditoUrl: "https://www.instagram.com/elcuadernodealan_/",
+        foto: "img/aquino.PNG", fotoCredito: "@ArianaOfNikki", fotoCreditoUrl: "https://www.tiktok.com/@arianaofnikki",
         alias: "Noctis",
         nivelAmenaza: "POR DEFINIR",
         estado: "Bajo observación... ¿Futura amenaza?",
@@ -152,7 +152,7 @@ Sería verdaderamente lamentable que, después de tantos esfuerzos por mantener 
       id: "ELENA.GRAVES", clave: "MEMENTO.MORI_731",
       expediente: {
         nombre: "Rubén Doblas Gürdensen",
-        foto: "img/rubius.PNG", fotoCredito: "@elcuadernodealan_", fotoCreditoUrl: "https://www.instagram.com/elcuadernodealan_/",
+        foto: "img/rubius.PNG", fotoCredito: "@ArianaOfNikki", fotoCreditoUrl: "https://www.tiktok.com/@arianaofnikki",
         alias: "land uten minner",
         nivelAmenaza: "POR DEFINIR",
         estado: "Experimento...¿Fallido?",
@@ -180,7 +180,7 @@ La faccion que maneja le da cierta "ventaja" los infectados no logran llegar has
       id: "Alistair-Voss", clave: "lasciate_ogni_speranza",
       expediente: {
         nombre: "Avery Green Brook",
-        foto: "img/avery.PNG", fotoCredito: "@elcuadernodealan_", fotoCreditoUrl: "https://www.instagram.com/elcuadernodealan_/",
+        foto: "img/avery.PNG", fotoCredito: "@ArianaOfNikki", fotoCreditoUrl: "https://www.tiktok.com/@arianaofnikki",
         alias: "The Failed Vessel",
         nivelAmenaza: "POR DEFINIR",
         estado: "Experimento fallido",
